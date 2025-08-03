@@ -1,0 +1,39 @@
+/* assets/css/overlay.css */
+
+.youtube-date-overlay-base {
+    position: absolute;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    pointer-events: none; /* So it doesn't interfere with video controls */
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.youtube-date-overlay-base.visible {
+    opacity: 1;
+}
+
+.position-top-right {
+    top: 10px;
+    right: 10px;
+}
+
+.position-top-left {
+    top: 10px;
+    left: 10px;
+}
+
+.position-bottom-right {
+    bottom: 10px;
+    right: 10px;
+}
+
+.position-bottom-left {
+    bottom: 10px;
+    left: 10px;
+}
